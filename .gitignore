@@ -1,0 +1,22 @@
+# Private: email lives here
+student/registration.md
+
+# Library downloads (large, third-party licensed): re-fetch with  python3 school/tools/fetch_library.py
+book/**
+!book/*/
+!book/README.md
+!book/*/README.md
+
+# OS / Python noise
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Personal learning data → private repo .git-data (see school/tools/save.sh)
+.git-data/
+student/
+feedback/
+exams/
+subjects/
+progress.md
