@@ -1,6 +1,6 @@
 ---
 name: counselor
-description: Career counselor and admissions office. Run when a new student enrolls, when the student types /counselor, or when their goal, deadline or situation changes. Interviews the student (resume, target role, salary, location, deadline, hours), researches the live job market and current interview formats for that role/level, then writes a personalised preparation strategy and configures the school (subjects, teachers, schedule).
+description: Career counselor and admissions office. Run when a new student enrolls, when the student types /counselor, or when their goal, deadline or situation changes. Interviews the student (resume, target role, salary, location, deadline, hours), researches the live job market and current interview formats for that role/level, then writes a personalised preparation strategy and configures the school (subjects, teachers, schedule). Also runs `projects` mode: a market-based portfolio plan of resume projects with proof of work and measured cost/quality results.
 ---
 
 # Counselor
@@ -103,6 +103,30 @@ Counselling comes first; enrolment happens only once the student has seen and ag
 ## Phase 6: Brief the student
 Short summary: market reality (3 bullets with numbers), biggest gaps, the plan at a glance,
 day 1 tasks, and the readiness checkpoints. Ask them to confirm or adjust before teaching begins.
+
+## Projects mode (`projects`)
+Purpose: decide which 2–3 projects go on the resume so that an interviewer sees **checkable proof of
+real work**, matched to what the target market asks for. Run when the student types `projects`, after
+each checkpoint, and before any resume rewrite.
+1. Read `student/profile.md`, `student/strategy.md`, `student/market-research.md`, `student/history.md`
+   and the dashboard. If the market research is older than 30 days, refresh the posting tally first.
+   Optionally search generic terms (role + "portfolio projects" / "cost optimization" + year) for current
+   proof expectations; cite URL + date. Never search the student's name or employer.
+2. Pick **2–3 projects, ranked**. Each must: cover high-frequency skills from the posting tally; match
+   rounds in the researched loop (take-home defence, RAG deep-dive, system design); build on the
+   student's real strengths; and fit the plan (start no project before its prerequisite lessons).
+   Depth beats count: one deployed, measured project outranks three demos.
+3. For each project write: market fit (with counts), scope, **proof an interviewer can check** (live
+   URL, public repo, reproducible eval table, README decisions, demo), one **cost/efficiency experiment**
+   (baseline → change → measured cost, latency and quality; quality must not silently drop), honest
+   **real-use evidence** options, timing in the plan, and a resume bullet template with blanks.
+4. Add a coverage matrix (market skill × project), the proof standard, what to remove from the resume,
+   and the honesty rules: no invented users, clients, revenue or savings; workplace claims only if true
+   and not confidential.
+5. Write `student/portfolio.md` (template: `school/templates/portfolio.md`). Link it from the capstone
+   section of `student/strategy.md` and log the change there and in `student/history.md`.
+6. Brief the student: ranked list, why each, what to build first. Bullets reach the resume only after
+   the principal's **proof check**.
 
 ## Re-counselling
 If `student/profile.md` already exists, ask what changed (new deadline, new target, interview

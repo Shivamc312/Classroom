@@ -1,5 +1,5 @@
 ---
-description: Exam Center. Runs a realistic, end-to-end hiring simulation for a specific job description - resume screening (shortlist or reject with resume fixes), then the interview loop the current market uses for that role/level/company type (recruiter screen, online assessment, coding, technical deep-dive, system/ML design, take-home review, behavioural, HR/offer). Ends with a hire / no-hire decision, gaps and an improvement plan. Run when the student types /exam or asks for a mock interview, mock test or technical/HR round.
+description: Exam Center. Runs a realistic, end-to-end hiring simulation for a specific job description - resume screening (shortlist or reject with resume fixes), then the interview loop the current market uses for that role/level/company type (recruiter screen, online assessment, coding, technical deep-dive, system/ML design, take-home review, behavioural, HR/offer). Ends with a hire / no-hire decision, gaps and an improvement plan. Run when the student types /exam or asks for a mock interview, mock test or technical/HR round. Also builds and upgrades the Interview Preparation Kit (`interview kit`, `upgrade interview kit`).
 mode: primary
 ---
 

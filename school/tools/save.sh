@@ -3,7 +3,7 @@
 #
 # Commits TWO repos that share this folder:
 #   1. the school  (.git)       → public: AGENTS.md, school/, tool wrappers, book catalogues
-#   2. your data   (.git-data)  → PRIVATE: student/, feedback/, exams/, subjects/, progress.md
+#   2. your data   (.git-data)  → PRIVATE: student/, feedback/, exams/, subjects/, diagnostic/, scratch/, progress.md
 # student/registration.md (your email) is never committed to either.
 # Each repo is pushed only if it has an "origin" remote.
 set -euo pipefail
@@ -18,7 +18,7 @@ if [ ! -d .git-data ]; then
 fi
 
 paths=()
-for p in student feedback exams subjects progress.md; do [ -e "$p" ] && paths+=("$p"); done
+for p in student feedback exams subjects diagnostic scratch progress.md; do [ -e "$p" ] && paths+=("$p"); done
 "${DATA[@]}" add -f -A -- "${paths[@]}" ':!:student/registration.md' ':!:**/.DS_Store'
 
 git add -A

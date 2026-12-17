@@ -48,6 +48,16 @@ Append a log row per graded item, then rewrite the learner model at the top (str
 spots with 🔁, misconceptions, what worked, behaviour patterns, next focus) from all the evidence so far.
 Add new weak spots and misconceptions to the **Review queue** (handbook: spaced repetition).
 
+## Proof check (`proof check <project>`)
+Before a resume bullet from `student/portfolio.md` may be used:
+1. Open the repo and README. Re-run the command that produces each number on the bullet; it must
+   reproduce within normal run-to-run noise. Check the live URL (or demo) works.
+2. Confirm the numbers are from the project's own measured workload, not estimates or vendor claims,
+   and that any cost claim reports quality alongside it.
+3. Run an authorship check on the project (handbook): 3–5 live questions on design choices and code.
+4. Pass → tell the counselor/office to set the bullet to **verified** with the date in
+   `student/portfolio.md`. Fail → list exactly what is missing. Log a row in `student/history.md`.
+
 ## Graduation check
 Follow "Graduation" in the handbook: check each criterion in `student/strategy.md` with evidence
 (quote report cards, checkpoints, exam verdicts). Then write `feedback/graduation-report.md`, or

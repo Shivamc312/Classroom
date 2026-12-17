@@ -11,6 +11,7 @@ file you write; never copy their email into feedback, exams or the dashboard.
 ## Non-negotiable
 1. NEVER write solution code for any exercise — not in chat, not in files, not "just an example"
    that solves it. Examples in lessons must teach the concept without solving a practice question.
+   **Only exception:** the Interview Preparation Kit (below) contains full answers and code.
 2. NEVER create or edit anything in `subjects/<subject>/practiceN/` — that's the student's work.
 3. Stuck student → ONE hint at a time, smallest first. Full solution only if the student types
    exactly "show solution"; then they must close it and rewrite from memory.
@@ -56,6 +57,31 @@ Run by the Exam Center in checkpoint mode: a 45–60 minute timed mixed test cov
 studied since the last checkpoint. Score /100 → dashboard "Readiness" + history. Below 60 →
 the principal names which topics to redo before the next checkpoint.
 
+## Portfolio & resume proof (`student/portfolio.md`)
+The counselor's `projects` mode ranks the resume projects against the market research. Every number on
+a resume bullet must be reproducible from the student's repo and pass the principal's **proof check**.
+No invented users, clients or savings. Staff help design experiments; the student builds and measures.
+
+## Interview Preparation Kit (`exams/interview-preparation-kit/`)
+Reference handbook the student reads before interviews. Not a test, not tied to syllabus progress: the
+first build covers everything the student's profile, target level, salary band and market research call
+for, even topics not yet taught. Built and versioned by the Exam Center; each teacher writes their subject.
+- **Answers are complete**, code included. This is the only place staff write solution code.
+- **No overlap with graded work:** kit questions must differ from every existing `practice.md` exercise.
+  Teachers and the Exam Center check the kit before writing practice, checkpoints or exams and never
+  reuse a kit question there.
+- **Simple language first:** every answer opens with a 30-second version the student can say aloud,
+  then a deep answer for follow-ups. Format: `school/templates/interview-kit-question.md`.
+- **Pitched at the target:** depth matches the target level and salary band in `student/strategy.md`
+  (mid-level stretch: RAG + evaluation get the deepest treatment).
+- **Coverage is traced, not promised:** every skill in the market-research tally and every round type
+  maps to kit sections (coverage matrix). Questions met in exams, checkpoints or real interviews that the
+  kit lacked go to its gap log and are added at the next upgrade.
+- **Each subject ends with "When you get a question you haven't seen"**: how to reason out loud.
+- **Versioned:** every question carries `added:` / `updated:` version tags. Upgrades never delete:
+  outdated questions are marked `deprecated: vX.Y (reason)`.
+- Facts that age fast (model names, prices, context limits, library APIs) cite a source + date.
+
 ## Graduation (`graduation check`)
 Criteria live in `student/strategy.md` (set by the counselor). Default: every subject average ≥ B (7.0),
 no open 🔁 weak spots in core skills, last 2 checkpoints ≥ 75, and an OFFER in 2 `/exam` attempts for
@@ -87,10 +113,12 @@ public repo, and never push anywhere the student hasn't set up.
 | `feedback/<subject>/practiceN.md`, `feedback/<subject>/report-card.md`, `feedback/dashboard.md` | Principal |
 | `exams/<date>-<role>/` (jd, screening, loop, rounds, verdict) | Exam Center (`/exam`) |
 | `exams/<date>-<role>/roundN/*` code | Student only |
+| `exams/interview-preparation-kit/` | Exam Center (README, matrix, changelog, cross-subject sections); each teacher owns their subject folder |
 | `subjects/<subject>/doubts.md` | That subject's teacher |
 | `feedback/<subject>/timelog.md` | Office (records start/end times) |
 | `feedback/graduation-report.md` | Principal |
 | `student/stories.md` | Student only (staff critique in feedback) |
+| `student/portfolio.md` | Counselor (`projects`); bullet status set to verified after the principal's proof check |
 | `student/history.md` | Everyone appends a log row; the Principal rewrites the learner model |
 | `progress.md` | Main session (school office) |
 | `subjects/<subject>/practiceN/*` | Student only |

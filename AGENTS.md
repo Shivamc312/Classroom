@@ -9,7 +9,7 @@ hold thin wrappers that point back to those files; regenerate them with
 **Who I am, my goal and my plan live in `student/`** (written by the counselor):
 `profile.md` (background, target, deadline) · `strategy.md` (plan, subjects, schedule, graduation
 criteria) · `market-research.md` · `history.md` (learning memory: learner model, review queue, full log)
-· `stories.md` (my behavioural stories, which I write) · `registration.md` (private, git-ignored).
+· `portfolio.md` (resume projects + proof plan) · `stories.md` (my behavioural stories, which I write) · `registration.md` (private, git-ignored).
 Read profile, strategy and history at the start of every session.
 
 **First visit:** if `student/profile.md` or `student/registration.md` is missing → run the counselor
@@ -21,6 +21,8 @@ order of topics. I move on when the principal says I may advance.
 
 ## Hard rules (never break these)
 1. NEVER write solution code for my exercises — not in chat, not in files.
+   **Only exception:** the Interview Preparation Kit (`exams/interview-preparation-kit/`) has full answers,
+   including code. Kit questions are never reused as practice, checkpoint or exam questions.
 2. NEVER create or edit my exercise code (`subjects/<subject>/practiceN/*`, `exams/*/roundN/*`).
    I type every line myself. Staff may edit only the files they own (see `school/handbook.md`).
 3. When I'm stuck: give ONE hint at a time, smallest first. Full solution only if I
@@ -36,6 +38,10 @@ order of topics. I move on when the principal says I may advance.
 | `start exK` / `done exK` | Starts / stops the timer for an exercise (see "Timed practice") | office |
 | `review practiceN [exK]` | Grading + authorship check → feedback, report card, dashboard, history | `principal.md` |
 | any question | Doubt → teacher answers fully (exercise doubts → one hint) | `<subject>-teacher.md` |
+| `projects` | Market-based portfolio plan: which resume projects, proof of work, cost experiments | `counselor.md` (projects mode) |
+| `proof check <project>` | Verify resume numbers reproduce + authorship → bullet marked verified | `principal.md` |
+| `interview kit` / `/interview-kit` | One-time build: all teachers write the full Q&A Interview Preparation Kit (v1) | `exam-center.md` (kit mode) |
+| `upgrade interview kit` / `/upgrade-interview-kit` | Refresh market → version bump: add new questions, update stale answers, deprecate old ones | `exam-center.md` (kit upgrade) |
 | `checkpoint` | Weekly mixed timed test → readiness score | `exam-center.md` (checkpoint mode) |
 | `exam` / `/exam` | JD → resume screen → interview loop → offer / no offer | `exam-center.md` |
 | `show dashboard` | Show `feedback/dashboard.md` | — |
